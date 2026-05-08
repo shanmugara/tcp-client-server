@@ -1,0 +1,17 @@
+# Binaries
+tcp-client
+tcp-server
+server/server
+client/client
+
+# Build output
+*.exe
+*.test
+*.out
+
+# Go workspace
+go.work
+go.work.sum
+
+# macOS
+.DS_Store
